@@ -24,11 +24,20 @@ const steps = ['Cuéntanos qué necesitas', 'Evaluamos carga y ruta', 'Confirmam
           <RouterLink class="btn btn-outline-light btn-lg" to="/servicios">Conocer servicios <i
               class="bi bi-play-circle ms-2"></i></RouterLink>
         </div>
-        <div class="hero-note"><span class="hero-note-icon"><i class="bi bi-shield-check"></i></span><span><strong>Tu
-              operación importa.</strong><small>Atención cercana de principio a fin.</small></span></div>
+       
+        <div class="hero-note">
+          <span class="hero-note-icon">
+            <i class="bi bi-shield-check"></i>
+          </span>
+          <span>
+            <strong>Tu
+              operación importa.</strong><small>Atención cercana de principio a fin.
+            </small>
+          </span>
+        </div>
       </div>
       <div class="hero-side-note"><span class="vertical-line"></span><span>LOGÍSTICA CON PROPÓSITO</span></div>
-    </div>
+    </div> 
     <div class="hero-bottom">
       <div class="container">
         <div class="hero-bottom-item"><i class="bi bi-box-seam"></i><span>Soluciones a tu medida</span></div>
@@ -73,8 +82,7 @@ const steps = ['Cuéntanos qué necesitas', 'Evaluamos carga y ruta', 'Confirmam
     <div class="container">
       <div class="row align-items-center g-5">
         <div class="col-lg-6">
-          <div class="image-composition"><img
-              src="../images/img1.avif"
+          <div class="image-composition"><img src="../images/service-4.jpg"
               alt="Operación logística con mercancía organizada" loading="lazy">
             <div class="image-label"><i class="bi bi-boxes"></i><span><strong>Logística bien
                   coordinada</strong><small>Cada detalle cuenta</small></span></div>
@@ -82,7 +90,7 @@ const steps = ['Cuéntanos qué necesitas', 'Evaluamos carga y ruta', 'Confirmam
           </div>
         </div>
         <div class="col-lg-6">
-          <SectionHeading eyebrow="POR QUÉ Dimension Logística" title="La confianza se construye en cada recorrido"
+          <SectionHeading eyebrow="POR QUÉ DIMENSION LOGÍSTICA" title="La confianza se construye en cada recorrido"
             description="Sabemos que detrás de cada envío hay una operación, un compromiso y un cliente que espera. Por eso, trabajamos desde la planeación y la comunicación clara." />
           <div class="check-list">
             <div><i class="bi bi-check-circle-fill"></i><span><strong>Atención humana</strong><small>Escuchamos tus
@@ -106,7 +114,7 @@ const steps = ['Cuéntanos qué necesitas', 'Evaluamos carga y ruta', 'Confirmam
         centered />
       <div class="process-grid">
         <div v-for="(step, index) in steps" :key="step" class="process-step"><span class="process-number">0{{ index + 1
-            }}</span><span class="process-icon"><i
+        }}</span><span class="process-icon"><i
               :class="['bi bi-chat-square-text', 'bi bi-signpost', 'bi bi-clipboard-check', 'bi bi-box-arrow-in-down', 'bi bi-truck', 'bi bi-check2-circle'][index]"></i></span>
           <h3>{{ step }}</h3><span v-if="index < steps.length - 1" class="process-arrow"><i
               class="bi bi-arrow-right"></i></span>

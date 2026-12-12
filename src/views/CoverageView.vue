@@ -11,7 +11,7 @@ const submitted = ref(false)
 
 // Reemplaza por el numero oficial de WhatsApp de DIMENSION LOGISTICA.
 // Formato Colombia: 57 + numero, sin espacios ni signos.
-const whatsapp = '3227672434'
+const whatsapp = '573227672434'
 
 function checkRoute() {
   submitted.value = true
@@ -75,50 +75,27 @@ Quedo atento a su respuesta.
             disponibilidad, cobertura, tarifas y tiempos de entrega.
           </p>
 
-          <form
-            class="form-panel mt-4"
-            @submit.prevent="checkRoute"
-          >
+          <form class="form-panel mt-4" @submit.prevent="checkRoute">
             <label class="form-label" for="origin">
               Ciudad de origen
             </label>
 
-            <input
-              id="origin"
-              v-model.trim="origin"
-              class="form-control"
-              type="text"
-              maxlength="100"
-              required
-              placeholder="Ej. Bogota, Cundinamarca"
-            />
+            <input id="origin" v-model.trim="origin" class="form-control" type="text" maxlength="100" required
+              placeholder="Ej. Bogota, Cundinamarca" />
 
             <label class="form-label mt-3" for="destination">
               Ciudad de destino
             </label>
 
-            <input
-              id="destination"
-              v-model.trim="destination"
-              class="form-control"
-              type="text"
-              maxlength="100"
-              required
-              placeholder="Ej. Medellin, Antioquia"
-            />
+            <input id="destination" v-model.trim="destination" class="form-control" type="text" maxlength="100" required
+              placeholder="Ej. Medellin, Antioquia" />
 
             <label class="form-label mt-3" for="cargo">
               Tipo de mercancia
             </label>
 
-            <input
-              id="cargo"
-              v-model.trim="cargo"
-              class="form-control"
-              type="text"
-              maxlength="150"
-              placeholder="Ej. Alimentos, muebles, materiales"
-            />
+            <input id="cargo" v-model.trim="cargo" class="form-control" type="text" maxlength="150"
+              placeholder="Ej. Alimentos, muebles, materiales" />
 
             <label class="form-label mt-3" for="weight">
               Cantidad de carga
@@ -126,23 +103,12 @@ Quedo atento a su respuesta.
 
             <div class="row g-2">
               <div class="col-7">
-                <input
-                  id="weight"
-                  v-model="weight"
-                  class="form-control"
-                  type="number"
-                  min="0.01"
-                  step="any"
-                  placeholder="Cantidad"
-                />
+                <input id="weight" v-model="weight" class="form-control" type="number" min="0.01" step="any"
+                  placeholder="Cantidad" />
               </div>
 
               <div class="col-5">
-                <select
-                  v-model="weightUnit"
-                  class="form-select"
-                  aria-label="Unidad de medida de la carga"
-                >
+                <select v-model="weightUnit" class="form-select" aria-label="Unidad de medida de la carga">
                   <option value="kilogramos">Kilogramos</option>
                   <option value="toneladas">Toneladas</option>
                   <option value="gramos">Gramos</option>
@@ -159,18 +125,10 @@ Quedo atento a su respuesta.
               Fecha estimada del transporte
             </label>
 
-            <input
-              id="date"
-              v-model="date"
-              class="form-control"
-              type="date"
-              :min="new Date().toISOString().slice(0, 10)"
-            />
+            <input id="date" v-model="date" class="form-control" type="date"
+              :min="new Date().toISOString().slice(0, 10)" />
 
-            <button
-              class="btn btn-navy mt-4 w-100"
-              type="submit"
-            >
+            <button class="btn btn-navy mt-4 w-100" type="submit">
               <i class="bi bi-whatsapp me-2"></i>
               Solicitar cotizacion por WhatsApp
             </button>
@@ -180,11 +138,7 @@ Quedo atento a su respuesta.
               Nuestro equipo comercial verificara las condiciones de la ruta.
             </p>
 
-            <div
-              v-if="submitted"
-              class="alert alert-info mt-3 mb-0"
-              role="status"
-            >
+            <div v-if="submitted" class="alert alert-info mt-3 mb-0" role="status">
               Si WhatsApp no se abre automaticamente, verifica si tu navegador
               bloqueo la ventana emergente.
             </div>
