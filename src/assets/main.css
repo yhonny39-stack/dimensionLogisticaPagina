@@ -2281,15 +2281,7 @@ textarea {
   overflow: hidden;
 }
 
-.services-hero {
-  position: relative;
-  min-height: 590px;
-  display: flex;
-  align-items: center;
-  background:
-    linear-gradient(90deg, rgba(2, 29, 67, 0.96), rgba(6, 59, 130, 0.65)),
-    url('https://queenlogistics.com.co/queen/assets/img/otra.jpeg') center 55% / cover no-repeat;
-}
+
 
 .hero-overlay {
   position: absolute;
@@ -2317,38 +2309,9 @@ textarea {
   margin-bottom: 16px;
 }
 
-.hero-label {
-  color: var(--dl-gold);
-  border: 1px solid rgba(229, 182, 47, 0.45);
-  background: rgba(229, 182, 47, 0.09);
-  border-radius: 30px;
-  padding: 10px 16px;
-}
 
-.services-hero h1 {
-  color: white;
-  font-size: clamp(2.6rem, 5vw, 4.5rem);
-  line-height: 1.08;
-  font-weight: 850;
-  max-width: 780px;
-  margin: 10px 0 24px;
-  letter-spacing: -1.8px;
-}
 
-.services-hero h1 span,
-.section-title span,
-.contact-content h2 span {
-  display: block;
-  color: var(--dl-gold);
-}
 
-.services-hero p {
-  color: rgba(255, 255, 255, 0.84);
-  font-size: 1.1rem;
-  max-width: 650px;
-  line-height: 1.85;
-  margin-bottom: 30px;
-}
 
 .hero-actions {
   display: flex;
@@ -2931,137 +2894,124 @@ textarea {
   line-height: 1.9;
   margin-bottom: 28px;
 }
-
-@media (max-width: 991.98px) {
-  .services-hero {
-    min-height: 530px;
-  }
-
-  .intro-section,
-  .catalog-section,
-  .fleet-section,
-  .process-section {
-    padding: 70px 0;
-  }
-
-  .catalog-heading {
-    align-items: flex-start;
-    flex-direction: column;
-  }
-
-  .intro-image {
-    margin-top: 15px;
-  }
-
-  .fleet-section .row>div:first-child {
-    margin-bottom: 10px;
-  }
-
-  .contact-banner {
-    padding: 45px 35px;
-  }
+.services-hero {
+  position: relative;
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  padding: 6rem 0 4rem;
+  color: #ffffff;
+  overflow: hidden;
 }
 
-@media (max-width: 575.98px) {
+.services-hero .hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(11, 31, 58, 0.92) 0%, rgba(11, 31, 58, 0.72) 100%);
+  z-index: 1;
+}
+
+/* Aquí forzamos columna para anular el flex horizontal de .hero-content */
+.services-hero .hero-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  text-align: left;
+  gap: 1.25rem;
+}
+
+.services-hero .hero-label {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  background: rgba(245, 184, 46, 0.15);
+  border: 1px solid rgba(245, 184, 46, 0.4);
+  color: #f5b82e;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.services-hero h1 {
+  font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 0;
+  max-width: 720px;
+}
+
+.services-hero h1 span {
+  display: block;
+  color: #f5b82e;
+}
+
+.services-hero p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 580px;
+  margin: 0;
+}
+
+.services-hero .hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.5rem;
+}
+
+.services-hero .hero-actions .btn {
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.services-hero .btn-gold {
+  background-color: #f5b82e;
+  border-color: #f5b82e;
+  color: #0b1f3a;
+}
+
+.services-hero .btn-gold:hover {
+  background-color: #e0a61e;
+  border-color: #e0a61e;
+  color: #0b1f3a;
+}
+
+.services-hero .hero-note {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.services-hero .hero-note i {
+  color: #f5b82e;
+}
+
+/* Ajuste para dispositivos móviles */
+@media (max-width: 767.98px) {
   .services-hero {
-    min-height: 550px;
-    background-position: 60% center;
+    min-height: auto;
+    padding: 5.5rem 0 3rem;
   }
 
-  .hero-content {
-    padding-top: 70px;
-    padding-bottom: 65px;
-  }
-
-  .services-hero h1 {
-    font-size: 2.55rem;
-    letter-spacing: -1px;
-  }
-
-  .services-hero p {
-    font-size: 1rem;
-  }
-
-  .hero-actions {
+  .services-hero .hero-actions {
     flex-direction: column;
-    align-items: stretch;
-  }
-
-  .hero-actions .btn {
     width: 100%;
   }
 
-  .intro-section,
-  .catalog-section,
-  .fleet-section,
-  .process-section {
-    padding: 58px 0;
-  }
-
-  .section-title {
-    font-size: 2.05rem;
-  }
-
-  .intro-image {
-    padding-left: 10px;
-  }
-
-  .intro-image>img {
-    height: 290px;
-  }
-
-  .image-caption {
-    width: 95%;
-    padding: 14px;
-  }
-
-  .category-filters {
-    gap: 7px;
-  }
-
-  .filter-button {
-    padding: 8px 12px;
-    font-size: 0.82rem;
-  }
-
-  .service-image {
-    height: 210px;
-  }
-
-  .service-body {
-    min-height: auto;
-  }
-
-  .vehicle-grid {
-    gap: 11px;
-  }
-
-  .vehicle-item {
-    min-height: 190px;
-  }
-
-  .vehicle-item>div {
-    left: 12px;
-    bottom: 13px;
-  }
-
-  .vehicle-item h3 {
-    font-size: 1rem;
-  }
-
-  .vehicle-item p {
-    font-size: 0.75rem;
-  }
-
-  .contact-section {
-    padding-bottom: 60px;
-  }
-
-  .contact-banner {
-    padding: 38px 23px;
+  .services-hero .hero-actions .btn {
+    width: 100%;
+    text-align: center;
   }
 }
-
 @media (prefers-reduced-motion: reduce) {
 
   .servicios-page *,
@@ -3069,5 +3019,74 @@ textarea {
   .servicios-page *::after {
     scroll-behavior: auto !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  flex: 1 0 auto;
+  display: flex;
+  align-items: center;
+  padding-bottom: 2rem;
+}
+
+.hero-note {
+  margin-top: 1.25rem;
+  margin-bottom: 1.5rem;
+  position: relative;
+  z-index: 2;
+}
+
+.hero-bottom {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  margin-top: auto;
+}
+
+/* Ajustes específicos para celulares */
+@media (max-width: 767.98px) {
+  .hero {
+    min-height: auto;
+    height: auto;
+    padding-top: 5rem; /* deja espacio si tienes navbar fijo arriba */
+  }
+
+  .hero-content {
+    flex-direction: column;
+    align-items: flex-start;
+    padding-bottom: 1.5rem;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-note {
+    margin-bottom: 1rem;
+  }
+
+  .hero-side-note {
+    display: none; /* suele apretar o desbordar el ancho en móviles */
+  }
+
+  .hero-bottom {
+    margin-top: 1rem;
   }
 }

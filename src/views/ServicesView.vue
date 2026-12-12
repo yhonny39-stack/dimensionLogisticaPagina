@@ -12,6 +12,10 @@ import service7 from '../images/service-7.jpg';
 import service9 from '../images/cta-bg2.jpg';
 import service10 from '../images/service-10.jpg';
 import service11 from '../images/service-11s.jpg';
+import service13 from '../images/frio.jpeg';
+import service14 from '../images/grua.jpeg';
+import service15 from '../images/monta.jpeg';
+import service16 from '../images/Operacion.png';
 const whatsapp = '573227672434'
 const busqueda = ref('')
 
@@ -49,7 +53,7 @@ const servicios = [
     categoria: 'Transporte',
     descripcion:
       'Transporte de productos que requieren condiciones de temperatura controlada, sujeto a la disponibilidad de equipos y las condiciones acordadas.',
-    imagen: service9,
+    imagen: service13,
     icono: 'bi-thermometer-snow',
   },
   {
@@ -67,7 +71,7 @@ const servicios = [
     categoria: 'Especializado',
     descripcion:
       'Coordinamos servicios para el traslado de maquinaria pesada y cargas que requieren equipos especiales, previa evaluación de cada operación.',
-    imagen: service6,
+    imagen: service14,
     icono: 'bi-cone-striped',
   },
   {
@@ -112,7 +116,7 @@ const servicios = [
     categoria: 'Especializado',
     descripcion:
       'Coordinamos operaciones de movilización, carga y descarga de mercancías con montacargas, según el tipo de carga y la disponibilidad del equipo.',
-    imagen: service11,
+    imagen: service15,
     icono: 'bi-boxes',
   },
 ]
@@ -252,7 +256,7 @@ function contactarGeneral() {
           <div class="col-lg-6">
             <div class="intro-image">
               <img
-                src="../images/camionLogo.png"
+                src="../images/Operacion.png"
                 alt="Operación de transporte de mercancías"
                 loading="lazy"
               />
@@ -421,7 +425,7 @@ function contactarGeneral() {
             <div class="vehicle-grid">
               <div class="vehicle-item">
                 <img
-                  src="../images/carros/turbo_refigerada.png"
+                  src="../images/carros/NHR.png "
                   alt="Camión de transporte"
                   loading="lazy"
                 />
@@ -434,7 +438,7 @@ function contactarGeneral() {
 
               <div class="vehicle-item">
                 <img
-                  src="../images/carros/NHR.png"
+                  src="../images/carros/turbo_refigerada.png"
                   alt="Vehículo de carga"
                   loading="lazy"
                 />
